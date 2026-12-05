@@ -1,0 +1,18 @@
+# Entorno de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Datos de la app (videos, análisis, token de acceso) y modelos descargados
+datos/
+resultados/
+*.pt
+calibracion*.json
+calibracion*_verificacion.png
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

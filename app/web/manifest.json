@@ -1,0 +1,9 @@
+{
+  "name": "Fútbol CV",
+  "short_name": "Fútbol CV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1411",
+  "theme_color": "#0c1411",
+  "icons": [{"src": "/web/icono.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

@@ -1,0 +1,15 @@
+# Visión por computadora
+ultralytics>=8.3
+opencv-python>=4.8
+numpy
+pandas
+scikit-learn
+matplotlib
+lap
+# App
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart
+qrcode[pil]
+imageio-ffmpeg
+pywebview>=5.0
