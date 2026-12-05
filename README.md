@@ -12,6 +12,7 @@ velocidad máxima, sprints, mapa de calor y recorrido. Todo en tu computador, si
 ![ByteTrack](https://img.shields.io/badge/Tracking-ByteTrack-orange)
 ![FastAPI](https://img.shields.io/badge/App-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Plataformas](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-gray)
+![Licencia](https://img.shields.io/badge/Licencia-AGPL--3.0-blue)
 
 </div>
 
@@ -379,9 +380,12 @@ Desde otro equipo, las rutas `/api/*` requieren el token (`?token=...` una vez, 
 
 ## Créditos y licencias
 
+**Fútbol CV se distribuye bajo la licencia [GNU AGPL-3.0](LICENSE).** Puedes usarlo, modificarlo y
+compartirlo libremente. Si distribuyes una versión modificada, o la ofreces como servicio a otras personas
+por red, debes publicar su código fuente bajo la misma licencia.
+
 - [Ultralytics YOLO](https://github.com/ultralytics/ultralytics): detección y tracking
-  (ByteTrack / BoT-SORT integrados). **Licencia AGPL-3.0:** si distribuyes este proyecto o lo ofreces como
-  servicio, revisa sus condiciones o la licencia comercial de Ultralytics.
+  (ByteTrack / BoT-SORT integrados), también bajo AGPL-3.0.
 - [OpenCV](https://opencv.org), [scikit-learn](https://scikit-learn.org), [pandas](https://pandas.pydata.org),
   [matplotlib](https://matplotlib.org): visión, clustering, datos y gráficos.
 - [FastAPI](https://fastapi.tiangolo.com), [pywebview](https://pywebview.flowrl.com),
